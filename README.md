@@ -1,12 +1,153 @@
-# ESSENZA — Beauty Studio
-A bilingual, buildless beauty store concept for static hosting. Vanilla JS, native WebGL, localStorage and an offline cache. English and Persian. 60 catalogue photos across 10 categories. Hash routes keep deep links functional under a GitHub Pages project path.
+# ESSENZA — Beauty & Cosmetics Store
 
-## Launch
-Open index.html to explore locally. For GitHub Pages, extract this archive, commit all contents directly to your repository root, and publish main / root. No npm, build, keys or CDN. Use HTTPS for the service worker. Allow caching to finish on first visit. Change the cache version in sw.js when updating files. Test #shop, #studio, #try, #gift, #admin. Demo discount GLOW10.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![WebGL](https://img.shields.io/badge/WebGL-990000?style=for-the-badge&logo=webgl&logoColor=white)
 
-## Scope
-All data, names, product characteristics, user profiles and orders are illustrative. No live payments, authentication, email, medical advice, analytics or remote AI. Admin is a public local simulation. Only use fictional data. Clear site data to reset. Each browser/origin has separate storage. Catalog labels are editorial examples and do not identify exact advertised SKUs. Photos and swatches illustrate categories. The 3D models are procedural concepts and the fixed portrait uses color overlays. See PHOTOS.md and fonts/LICENSE.txt. Check photo, model and trademark rights before public or commercial use.
+A modern, bilingual beauty e-commerce frontend featuring
+interactive shopping experiences, virtual makeup try-on,
+and responsive design.
 
-Version 2 — Jade, Rose and Iris palettes via the footer; local search history, keyboard navigation and a back control. Open search with Ctrl+K or slash. Use arrows to select a result, Enter to open and Escape to dismiss.
+## 🌐 Live Demo
 
-V3 — Sage, Sand, Mist. The uploaded IRANSansMobile.woff2 is the primary font. Check that your font license permits hosting and source redistribution before publishing. The bundled Noto license applies only to Noto Sans Arabic. Select multiple brands and categories in Search. Use the category drawer for individual product photos.
+[Explore ESSENZA Online](https://hrmdasa2000-lab.github.io/ESSENZA-Beauty/)
+
+---
+
+## ✨ Key Features
+
+- Virtual makeup try-on
+- Interactive beauty studio
+- Advanced product search and filtering
+- Product category navigation
+- Shopping cart functionality
+- Persian and English language support
+- RTL and LTR layouts
+- Light and dark themes
+- Multiple customizable color palettes
+- Responsive mobile and desktop design
+- Local storage and offline caching
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|------------|---------|
+| HTML5 | Semantic structure |
+| CSS3 | Responsive layouts and animations |
+| JavaScript | Application logic and interactions |
+| WebGL | Interactive visual effects |
+| LocalStorage | Client-side data persistence |
+| Service Worker | Offline caching |
+| GitHub Pages | Deployment |
+
+## 💄 Beauty Studio
+
+The interactive beauty studio allows users to explore
+different makeup shades through a virtual try-on experience.
+
+- Lipstick color preview
+- Eyeshadow simulation
+- Blush color preview
+- Interactive shade selection
+
+## 🎨 Design Philosophy
+
+ESSENZA combines elegant typography, soft color palettes,
+real product photography, and intuitive navigation
+to create an engaging beauty shopping experience.
+
+The interface supports both Persian and English users
+with direction-aware layouts.
+
+## 📱 Responsive Design
+
+Designed for different screen sizes and devices.
+
+- Desktop
+- Laptop
+- Tablet
+- Mobile
+
+## 🚀 Getting Started
+
+Clone the repository.
+
+```bash
+git clone https://github.com/hrmdasa2000-lab/ESSENZA-Beauty.git
+```
+
+Navigate to the project directory.
+
+```bash
+cd ESSENZA-Beauty
+```
+
+Open index.html in your browser or use a local HTTP server.
+
+No package installation or build process is required.
+
+## 📂 Project Structure
+
+```text
+ESSENZA-Beauty/
+├── index.html
+├── style.css
+├── app.js
+├── catalog.js
+├── studio.js
+├── mirror.js
+├── enhancements.js
+├── manifest.json
+├── sw.js
+├── fonts/
+├── img/
+└── README.md
+```
+
+## 🎯 Project Objectives
+
+- Create an engaging online shopping experience
+- Simplify product discovery
+- Demonstrate interactive frontend development
+- Explore virtual product visualization
+- Deliver a bilingual user experience
+
+## 🔮 Future Improvements
+
+- Backend and database integration
+- User authentication
+- Online payment integration
+- AI-powered product recommendations
+- Real-time camera-based makeup try-on
+- Administrative dashboard
+
+## 📌 Project Status
+
+Frontend portfolio demonstration.
+
+Payment processing, authentication, and backend
+services are planned for future development.
+
+## 📄 Assets & Licensing
+
+Third-party images, fonts, and trademarks remain subject
+to their respective ownership and licensing terms.
+
+See PHOTOS.md and the font documentation for details.
+
+## 👨‍💻 Developer
+
+**Full-Stack Developer | Web Designer | AI & Automation**
+
+[GitHub Profile](https://github.com/hrmdasa2000-lab)
+
+### Other Projects
+
+- [Bicycle Store](https://hrmdasa2000-lab.github.io/BycicleStore/)
+- [Motor Market](https://hrmdasa2000-lab.github.io/motorMarket/)
+- [LUMIERE Clinic](https://hrmdasa2000-lab.github.io/LUMIERE-CLINIC/)
+
+---
+
+⭐ If you find this project interesting, consider giving it a star.
