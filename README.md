@@ -14,6 +14,25 @@ and responsive design.
 [Explore ESSENZA Online](https://hrmdasa2000-lab.github.io/ESSENZA-Beauty/)
 
 ---
+## 📸 Project Preview
+
+### 🏠 Homepage
+
+![ESSENZA Homepage](screenshots/homepage.png)
+
+### 🛍️ Product Collection
+
+![Product Collection](screenshots/products.png)
+
+### 💄 Interactive Beauty Studio
+
+![Virtual Makeup Try-On](screenshots/beauty-studio.png)
+
+### 🌙 Dark Mode Experience
+
+![Dark Mode](screenshots/dark-mode.png)
+
+---
 
 ## ✨ Key Features
 
